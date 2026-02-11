@@ -16,6 +16,8 @@ if not text:
     print("Selection is empty.")
     sys.exit(0)
 
+text.replace("\n", ".")
+
 print(f"Narrating: {text[:50]}...")
 
 # 2. Setup Kokoro (GPU)
